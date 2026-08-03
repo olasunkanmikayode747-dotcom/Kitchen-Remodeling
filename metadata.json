@@ -1,0 +1,6 @@
+{
+  "name": "Aetheria Kitchen & Bath Remodeling",
+  "description": "A modern, luxury, conversion-focused website for Kitchen & Bath Remodeling featuring interactive before & after sliders, project portfolios, and online consultation scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
